@@ -10,6 +10,10 @@
 
 {{about}}
 
+### 📊 Projects
+
+{{projects}}
+
 ### 🛠️ Skills & Tools
 
 {{skills}}

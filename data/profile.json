@@ -1,21 +1,43 @@
 {
   "greeting": "Hi there 👋",
   "name": "Saeed Hosseinzadeh",
-  "tagline": "I bridge the gap between cutting-edge AI solutions and real-world engineering challenges.",
+  "tagline": "I turn messy data into clear answers with SQL, Python and Power BI.",
   "roles": [
-    "Applied AI & Machine Learning Engineer",
     "Data Analyst",
+    "Applied AI & Machine Learning",
     "Materials & Advanced Manufacturing Engineer"
   ],
-  "about": "With expertise spanning Python, SQL, SSMS, Tableau, Power BI, TensorFlow, PyTorch, Scikit-learn, and advanced analytics, I deliver impactful solutions in AI, data science, and manufacturing. I design and implement robust data pipelines and machine learning models to drive business and research outcomes.",
+  "about": "I am looking for a data analyst role. My background is in materials and advanced manufacturing engineering, and I have since built SQL data warehouses, machine learning models and AI agent workflows.",
+  "projects": [
+    {
+      "name": "SQL data warehouse",
+      "url": "https://github.com/saeedengai/sql-data-warehouse",
+      "description": "Combines CRM and ERP sales data in SQL Server, using bronze, silver and gold layers, a star schema and data quality checks."
+    },
+    {
+      "name": "SQL analytics toolkit",
+      "url": "https://github.com/saeedengai/sql-explore-analytics-toolkit",
+      "description": "Thirteen SQL scripts that explore about 60,000 sales records: trends, rankings, customer segments and two reports. Built during a course."
+    },
+    {
+      "name": "Credit card fraud detection",
+      "url": "https://github.com/saeedengai/credit-card-fraud-detection",
+      "description": "Compares machine learning models in Python on data where fraud is rare, and explains the trade-off between missed fraud and false alarms."
+    },
+    {
+      "name": "Multi-agent LinkedIn post generator",
+      "url": "https://github.com/saeedengai/Multi-Agents-Workflow",
+      "description": "Three AI agents research, write and edit a draft that a person reviews before posting. Built with CrewAI and Google Gemini."
+    }
+  ],
   "skills": {
-    "Languages & Databases": ["Python", "SQL", "SSMS"],
-    "Machine Learning & AI": ["TensorFlow", "PyTorch", "Scikit-learn", "NLP", "LLMs", "Object Detection", "Time Series Analysis", "Multi-Agent Systems"],
-    "Data Visualization & BI": ["Power BI", "Tableau", "Seaborn", "Plotly", "Matplotlib"]
+    "Data Analysis": ["SQL", "SQL Server (SSMS)", "Python"],
+    "Data Visualization & BI": ["Power BI", "Tableau", "Matplotlib", "Seaborn", "Plotly"],
+    "Machine Learning & AI": ["Scikit-learn", "TensorFlow", "PyTorch", "Time Series Analysis", "Object Detection", "NLP", "LLMs", "Multi-Agent Systems"]
   },
   "links": [
     { "name": "LinkedIn", "url": "https://www.linkedin.com/in/saeedhsz" },
     { "name": "Portfolio (Notion)", "url": "https://www.notion.so/Saeed-Hosseinzadeh-24be08e1a35a807bbcb0c85c1f91268a?source=copy_link" }
   ],
-  "footer": "Get back to work"
+  "footer": "Open to data analyst roles"
 }
