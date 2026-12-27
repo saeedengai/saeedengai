@@ -28,6 +28,12 @@ def render_roles(roles):
     return " | ".join(roles)
 
 
+def render_projects(projects):
+    """Turn the projects list into a bulleted list: linked name, then description."""
+    return "\n".join(f"- **[{item['name']}]({item['url']})**: {item['description']}"
+                     for item in projects)
+
+
 def render_skills(skills):
     """Turn the skills dict into a bulleted list, one line per category."""
     lines = [f"- **{category}:** " + ", ".join(items)
@@ -52,6 +58,7 @@ def main():
         "tagline": data["tagline"],
         "roles": render_roles(data["roles"]),
         "about": data["about"],
+        "projects": render_projects(data["projects"]),
         "skills": render_skills(data["skills"]),
         "links": render_links(data["links"]),
         "footer": data["footer"],
